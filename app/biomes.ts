@@ -15,6 +15,8 @@
  * work … you do not need to give credit"). Downloaded 1K variants; each file was
  * verified against the API's own md5 — see scripts/validate-env-assets.mjs.
  */
+import { assetUrl } from './asset-url';
+
 export type Biome = 'studio' | 'seaside' | 'forest' | 'grassland' | 'urban';
 
 export type SceneryKind = 'none' | 'sea' | 'trees' | 'hills' | 'skyline';
@@ -82,11 +84,11 @@ export const BIOME_CONFIG: Record<Biome, BiomeConfig> = {
   },
   seaside: {
     assets: {
-      hdri: '/env/seaside/small_harbor_01_1k.hdr',
+      hdri: assetUrl('/env/seaside/small_harbor_01_1k.hdr'),
       ground: {
-        map: '/env/seaside/sand_01_1k_diffuse.jpg',
-        normalMap: '/env/seaside/sand_01_1k_nor_gl.jpg',
-        armMap: '/env/seaside/sand_01_1k_arm.jpg',
+        map: assetUrl('/env/seaside/sand_01_1k_diffuse.jpg'),
+        normalMap: assetUrl('/env/seaside/sand_01_1k_nor_gl.jpg'),
+        armMap: assetUrl('/env/seaside/sand_01_1k_arm.jpg'),
       },
     },
     // Small sand pad; the water ring starts at ~44 m and runs to the horizon.
@@ -103,11 +105,11 @@ export const BIOME_CONFIG: Record<Biome, BiomeConfig> = {
   },
   forest: {
     assets: {
-      hdri: '/env/forest/rainforest_trail_1k.hdr',
+      hdri: assetUrl('/env/forest/rainforest_trail_1k.hdr'),
       ground: {
-        map: '/env/forest/forest_ground_04_1k_diffuse.jpg',
-        normalMap: '/env/forest/forest_ground_04_1k_nor_gl.jpg',
-        armMap: '/env/forest/forest_ground_04_1k_arm.jpg',
+        map: assetUrl('/env/forest/forest_ground_04_1k_diffuse.jpg'),
+        normalMap: assetUrl('/env/forest/forest_ground_04_1k_nor_gl.jpg'),
+        armMap: assetUrl('/env/forest/forest_ground_04_1k_arm.jpg'),
       },
     },
     groundSize: 620,
@@ -123,11 +125,11 @@ export const BIOME_CONFIG: Record<Biome, BiomeConfig> = {
   },
   grassland: {
     assets: {
-      hdri: '/env/grassland/meadow_2_1k.hdr',
+      hdri: assetUrl('/env/grassland/meadow_2_1k.hdr'),
       ground: {
-        map: '/env/grassland/leafy_grass_1k_diffuse.jpg',
-        normalMap: '/env/grassland/leafy_grass_1k_nor_gl.jpg',
-        armMap: '/env/grassland/leafy_grass_1k_arm.jpg',
+        map: assetUrl('/env/grassland/leafy_grass_1k_diffuse.jpg'),
+        normalMap: assetUrl('/env/grassland/leafy_grass_1k_nor_gl.jpg'),
+        armMap: assetUrl('/env/grassland/leafy_grass_1k_arm.jpg'),
       },
     },
     groundSize: 700,
@@ -143,11 +145,11 @@ export const BIOME_CONFIG: Record<Biome, BiomeConfig> = {
   },
   urban: {
     assets: {
-      hdri: '/env/urban/canary_wharf_1k.hdr',
+      hdri: assetUrl('/env/urban/canary_wharf_1k.hdr'),
       ground: {
-        map: '/env/urban/asphalt_02_1k_diffuse.jpg',
-        normalMap: '/env/urban/asphalt_02_1k_nor_gl.jpg',
-        armMap: '/env/urban/asphalt_02_1k_arm.jpg',
+        map: assetUrl('/env/urban/asphalt_02_1k_diffuse.jpg'),
+        normalMap: assetUrl('/env/urban/asphalt_02_1k_nor_gl.jpg'),
+        armMap: assetUrl('/env/urban/asphalt_02_1k_arm.jpg'),
       },
     },
     groundSize: 620,

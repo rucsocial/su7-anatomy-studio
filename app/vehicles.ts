@@ -2,6 +2,7 @@
  * Vehicle registry — Xiaomi SU7 variants (CC-BY-4.0).
  */
 import { parts as su7Parts, describePiece as describeSu7, type PartId as Su7PartId } from './su7-parts';
+import { assetUrl } from './asset-url';
 
 export type AboutBlock = {
   /** Plain paragraphs (may contain markdown-like [text](url) links parsed lightly in UI) */
@@ -186,8 +187,8 @@ export const VEHICLES: Record<VehicleId, VehicleConfig> = {
     plaqueTop: 'X I A O M I',
     plaqueTitle: 'SU7',
     loadingText: 'Loading the detailed SU7…',
-    modelPath: '/models/su7-web.glb?v=39',
-    catalogPath: '/models/su7-manifest.json',
+    modelPath: assetUrl('/models/su7-web.glb?v=39'),
+    catalogPath: assetUrl('/models/su7-manifest.json'),
     // su7-web.glb already bakes the metric scale (0.2533) and X −90° on vehicle_root.
     // Do NOT re-apply that transform here — it would double-scale and over-rotate the car.
     rotation: [0, 0, 0],
@@ -252,7 +253,7 @@ export const VEHICLES: Record<VehicleId, VehicleConfig> = {
     // Doors fused into body; panoramic roof_glass is fixed — nothing openable on this asset.
     openables: { doors: false, windows: false },
     // Center screen atlas ships a white car — retint to black to match paint_body.
-    screenTintPath: '/models/su7-overview-screen-black.png',
+    screenTintPath: assetUrl('/models/su7-overview-screen-black.png'),
     screenTintMaterialNames: ['Mesh13'],
   },
   /**
@@ -268,8 +269,8 @@ export const VEHICLES: Record<VehicleId, VehicleConfig> = {
     plaqueTop: 'X I A O M I',
     plaqueTitle: 'SU7 海湾蓝',
     loadingText: 'Loading SU7 海湾蓝 (170K)…',
-    modelPath: '/models/939243423__su7.glb?v=170',
-    catalogPath: '/models/su7-detail-manifest.json',
+    modelPath: assetUrl('/models/939243423__su7.glb?v=170'),
+    catalogPath: assetUrl('/models/su7-detail-manifest.json'),
     rotation: [0, Math.PI / 2, 0],
     scale: 1,
     parts: su7Parts as unknown as VehiclePartInfo[],
@@ -372,7 +373,7 @@ export const VEHICLES: Record<VehicleId, VehicleConfig> = {
     // GLB Car_body is #076D87 (deep teal). Lift toward official 海湾蓝 (bay cyan-blue).
     // Overview SU7 remains black (baked paint_body #000000) — do not copy this there.
     paintHex: '#0C82A0',
-    screenTintPath: '/models/su7-detail-screen-gulf.jpg',
+    screenTintPath: assetUrl('/models/su7-detail-screen-gulf.jpg'),
     screenTintMaterialNames: ['interior1'],
     // Four door groups + door glass exist; no separate frunk/trunk/hood lids in this GLB.
     // Four door groups + door glass. No separate frunk/trunk/hood lids in this GLB.

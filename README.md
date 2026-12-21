@@ -22,11 +22,20 @@ Open `http://127.0.0.1:3015/`.
 
 ### Online preview
 
-Once GitHub Pages is enabled for this repo (branch `gh-pages`), open:
+GitHub Pages (branch `gh-pages`) is published at:
 
 **https://rucsocial.github.io/su7-anatomy-studio/**
 
 No install required — browser only (WebGL).
+
+The Pages build must use the `/su7-anatomy-studio/` base path for its JS, model, environment and manifest URLs:
+
+```sh
+npm run build:pages
+# publish dist/vercel to the gh-pages branch
+```
+
+`npm run build:vercel` keeps the root base (`/`) for Vercel. Runtime assets use `assetUrl()` so both bases work.
 
 ## Validation
 
